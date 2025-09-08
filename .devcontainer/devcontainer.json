@@ -1,0 +1,16 @@
+{
+  "name": "Kong + Node.js Dev Container",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "node-api",
+  "workspaceFolder": "/app",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-azuretools.vscode-docker",
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode"
+      ]
+    }
+  },
+  "remoteUser": "node"
+}

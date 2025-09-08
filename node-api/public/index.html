@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pasarela de Pagos</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 30px;
+    }
+    h1 {
+      color: #333;
+    }
+    .pasarela {
+      display: flex;
+      gap: 40px;
+      margin-top: 30px;
+    }
+    .opcion {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      width: 250px;
+      text-align: center;
+    }
+    footer {
+      margin-top: 40px;
+      font-size: 14px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <h1>Selecciona tu método de pago</h1>
+
+  <section class="pasarela">
+    <!-- Opción PayPal -->
+    <div class="opcion">
+      💲 PayPal
+      <div id="paypal-button-container" style="margin-top:10px;"></div>
+    </div>
+
+    <!-- Opción Criptomonedas -->
+    <div class="opcion">
+      💲 Criptomonedas
+      <div id="cripto-button-container" style="margin-top:10px;"></div>
+      <a href="https://nowpayments.io/payment/?iid=4698422592&source=button" target="_blank" rel="noreferrer noopener">
+        <img src="https://nowpayments.io/images/embeds/payment-button-white.svg" alt="Botón de pagos en Bitcoin y otras criptomonedas, marca NOWPayments">
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 CursosOnline - Diego Perez</p>
+  </footer>
+
+  <!-- PayPal SDK -->
+  <script src="https://www.paypal.com/sdk/js?client-id=AeeqRQ0BujfG9pNRWRxzRG-Lk00k9C4rZc2m6BRb9WtbBUGOsWV03BmzEvUt-bspWQAP6lExuA__H8AV&currency=USD"></script>
+  <script src="script.js"></script>
+</body>
+</html>
